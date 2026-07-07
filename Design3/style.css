@@ -1,0 +1,397 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+}
+
+.main .left {
+  height: 100%;
+  width: 50%;
+  background-color: #fefefe;
+}
+
+.main .right {
+  height: 100%;
+  width: 50%;
+  background-color: #bc3c30;
+}
+
+.main .left .nav {
+  font-family:
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI Variable Display",
+    "Segoe UI",
+    Helvetica,
+    "Apple Color Emoji",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif,
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  padding: 40px;
+  height: 80px;
+  width: 100%;
+  background-color: #fefefe;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 150px;
+}
+
+.main .left .nav h1 {
+  font-weight: 700;
+}
+
+.main .left .nav .search {
+  height: 35px;
+  width: 250px;
+  border-radius: 20px;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+.main .left .nav .search img {
+  height: 20px;
+  filter: brightness(0) saturate(100%) invert(36%) sepia(0%) saturate(0%)
+    hue-rotate(0deg) brightness(96%) contrast(91%);
+}
+
+.main .left .nav .search p {
+  color: #5a5a5a;
+  font-size: 16px;
+}
+
+.main .right .nav2 {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  font-family:
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI Variable Display",
+    "Segoe UI",
+    Helvetica,
+    "Apple Color Emoji",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif,
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  padding: 40px;
+  height: 80px;
+  width: 100%;
+  color: #fefefe;
+  font-weight: 400;
+}
+
+#insect {
+  position: absolute;
+  height: 80%;
+  width: 60%;
+  transform: translate(33.3%, 16%);
+}
+
+#classification {
+  position: absolute;
+  transform: translate(-10%, 420%) rotate(-91deg);
+  font-family: "Satisfy", cursive;
+  font-size: 55px;
+  letter-spacing: 3px;
+  font-weight: 500;
+}
+
+.classificationList {
+  font-family:
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI Variable Display",
+    "Segoe UI",
+    Helvetica,
+    "Apple Color Emoji",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif,
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #fefefe;
+  width: 10%;
+  height: 68%;
+  position: absolute;
+  transform: translate(190%, 15%);
+}
+
+.classificationList .item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.classificationList .dot {
+  width: 8px;
+  height: 8px;
+  margin-top: 8px;
+  border-radius: 50%;
+  background: #b53930;
+  flex-shrink: 0;
+}
+
+.classificationList .text {
+  width: 170px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e8dada;
+}
+
+.classificationList .item:last-child .text {
+  border-bottom: none;
+}
+
+.classificationList .text h3 {
+  margin-bottom: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+}
+
+.classificationList .text p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* .main .right .rightContent{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    height: 85%;
+    width: 40%;
+    background-color: #817e7e;
+    margin-left: 40%;
+} */
+
+.main .right .heading h1 {
+  font-size: 50px;
+  font-weight: 400;
+  color: #fefefe;
+  position: absolute;
+  transform: translate(145%, 70%);
+}
+
+.main .right .midContent {
+  display: flex;
+  position: absolute;
+  width: 16%;
+  height: 25%;
+  transform: translate(106%, 120%);
+}
+
+main .right .midContent .secOne {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 140px;
+  border-right: 1px solid #e8dada;
+}
+
+main .right .midContent .secOne img {
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%)
+    hue-rotate(0deg) brightness(104%) contrast(99%);
+  height: 130px;
+  width: 150px;
+}
+
+main .right .midContent .secOne p {
+  font-family:
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI Variable Display",
+    "Segoe UI",
+    Helvetica,
+    "Apple Color Emoji",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif,
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  color: #fefefe;
+  font-size: 12px;
+  position: absolute;
+  bottom: 6%;
+}
+
+main .right .midContent .secTwo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 140px;
+}
+
+.rightList {
+  margin-left: 70px;
+  font-family:
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI Variable Display",
+    "Segoe UI",
+    Helvetica,
+    "Apple Color Emoji",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif,
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 10%;
+  height: 68%;
+  position: absolute;
+  transform: translate(190%, 15%);
+}
+
+.rightList .item2 {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.rightList .dot2 img {
+  width: 25px;
+  height: 25px;
+  margin-top: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.rightList .text2 {
+  width: 170px;
+  padding-bottom: 15px;
+}
+
+.rightList .text2 h3 {
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #fefefe;
+}
+
+.rightList .text2 p {
+  font-size: 12px;
+  color: #fefefe;
+  font-weight: 300;
+  width: 200px;
+}
+
+#im {
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%)
+    hue-rotate(0deg) brightness(104%) contrast(99%);
+}
+
+.purchase-section {
+  font-family:
+    ui-sans-serif,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI Variable Display",
+    "Segoe UI",
+    Helvetica,
+    "Apple Color Emoji",
+    "Noto Sans Arabic",
+    "Noto Sans Hebrew",
+    Arial,
+    sans-serif,
+    "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  position: absolute;
+  transform: translate(350%, 170%);
+  margin-top: 40px;
+  width: 300px;
+}
+
+.price {
+  font-size: 2rem;
+  color: #f7d69d;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  color: #f6e7dc;
+  font-size: 14px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  width: 36px;
+  height: 20px;
+  background: #e7cb97;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 50%;
+  left: 3px;
+  top: 3px;
+  transition: 0.3s;
+}
+
+.collection-btn {
+  margin-top: 28px;
+  height: 18%;
+  width: 70%;
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #e7cb97;
+  color: #4b3325;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
